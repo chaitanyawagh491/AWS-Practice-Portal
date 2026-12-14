@@ -1,0 +1,500 @@
+{
+  "pdf1Count": 429,
+  "pdf2Count": 811,
+  "totalExtracted": 1240,
+  "singleAnswerCount": 1008,
+  "multipleResponseCount": 232,
+  "verifiedAnswersCount": 1231,
+  "needsManualVerificationCount": 9,
+  "needsManualVerificationItems": [
+    {
+      "id": "PDF1-Q030",
+      "globalNumber": 30,
+      "source": "PDF1",
+      "originalNumber": 30,
+      "sourcePage": 6,
+      "reason": "No bolded answer option detected in source PDF 1."
+    },
+    {
+      "id": "PDF1-Q031",
+      "globalNumber": 31,
+      "source": "PDF1",
+      "originalNumber": 31,
+      "sourcePage": 6,
+      "reason": "No bolded answer option detected in source PDF 1."
+    },
+    {
+      "id": "PDF1-Q065",
+      "globalNumber": 65,
+      "source": "PDF1",
+      "originalNumber": 65,
+      "sourcePage": 12,
+      "reason": "No bolded answer option detected in source PDF 1."
+    },
+    {
+      "id": "PDF1-Q112",
+      "globalNumber": 112,
+      "source": "PDF1",
+      "originalNumber": 112,
+      "sourcePage": 20,
+      "reason": "No bolded answer option detected in source PDF 1."
+    },
+    {
+      "id": "PDF1-Q190",
+      "globalNumber": 190,
+      "source": "PDF1",
+      "originalNumber": 190,
+      "sourcePage": 33,
+      "reason": "No bolded answer option detected in source PDF 1."
+    },
+    {
+      "id": "PDF1-Q223",
+      "globalNumber": 223,
+      "source": "PDF1",
+      "originalNumber": 223,
+      "sourcePage": 39,
+      "reason": "Question asks for 2 answers, but 1 option(s) (C) are bolded in source PDF 1."
+    },
+    {
+      "id": "PDF2-Q060",
+      "globalNumber": 489,
+      "source": "PDF2",
+      "originalNumber": 60,
+      "sourcePage": 18,
+      "reason": "Correct Answer footer missing in source PDF 2; answer (C) was extracted from the green option border."
+    },
+    {
+      "id": "PDF2-Q264",
+      "globalNumber": 693,
+      "source": "PDF2",
+      "originalNumber": 264,
+      "sourcePage": 79,
+      "reason": "Question asks to select 2 options, but source PDF 2 marks 3 answer(s) (A,C,E)."
+    },
+    {
+      "id": "PDF2-Q488",
+      "globalNumber": 917,
+      "source": "PDF2",
+      "originalNumber": 488,
+      "sourcePage": 146,
+      "reason": "No Correct Answer footer or green highlight box present in source PDF 2."
+    }
+  ],
+  "withExplanationCount": 163,
+  "duplicateGroupCount": 25,
+  "totalQuestionsInDuplicateGroups": 50,
+  "duplicateGroups": [
+    {
+      "groupId": "DUP-001",
+      "questionIds": [
+        "PDF2-Q177",
+        "PDF2-Q201"
+      ],
+      "sources": [
+        "PDF2 #177",
+        "PDF2 #201"
+      ],
+      "sampleQuestion": "How might an AWS client implement common access restrictions to a big group of users easily?"
+    },
+    {
+      "groupId": "DUP-002",
+      "questionIds": [
+        "PDF2-Q178",
+        "PDF2-Q203"
+      ],
+      "sources": [
+        "PDF2 #178",
+        "PDF2 #203"
+      ],
+      "sampleQuestion": "Which AWS feature should a client exploit to ensure an application's high availability?"
+    },
+    {
+      "groupId": "DUP-003",
+      "questionIds": [
+        "PDF2-Q179",
+        "PDF2-Q204"
+      ],
+      "sources": [
+        "PDF2 #179",
+        "PDF2 #204"
+      ],
+      "sampleQuestion": "Which AWS services are available for application deployment? (Select two.)"
+    },
+    {
+      "groupId": "DUP-004",
+      "questionIds": [
+        "PDF2-Q180",
+        "PDF2-Q205"
+      ],
+      "sources": [
+        "PDF2 #180",
+        "PDF2 #205"
+      ],
+      "sampleQuestion": "Which responsibility do customers bear while using Amazon EC2? (Select two.)"
+    },
+    {
+      "groupId": "DUP-005",
+      "questionIds": [
+        "PDF2-Q181",
+        "PDF2-Q206"
+      ],
+      "sources": [
+        "PDF2 #181",
+        "PDF2 #206"
+      ],
+      "sampleQuestion": "A business needs handle a huge volume of data from social network accounts using high-throughput graphical queries. Which AWS service will a"
+    },
+    {
+      "groupId": "DUP-006",
+      "questionIds": [
+        "PDF2-Q182",
+        "PDF2-Q207"
+      ],
+      "sources": [
+        "PDF2 #182",
+        "PDF2 #207"
+      ],
+      "sampleQuestion": "Which AWS service enables the use of the AWS Cloud to host a NoSQL database?"
+    },
+    {
+      "groupId": "DUP-007",
+      "questionIds": [
+        "PDF2-Q183",
+        "PDF2-Q208"
+      ],
+      "sources": [
+        "PDF2 #183",
+        "PDF2 #208"
+      ],
+      "sampleQuestion": "On an Amazon EC2 instance, a batch job takes 5 hours to complete. Monthly, the quantity of data to be processed doubles, and the time requir"
+    },
+    {
+      "groupId": "DUP-008",
+      "questionIds": [
+        "PDF2-Q184",
+        "PDF2-Q211"
+      ],
+      "sources": [
+        "PDF2 #184",
+        "PDF2 #211"
+      ],
+      "sampleQuestion": "Which AWS function will assist users in determining the CPU capacity of an application running on an Amazon EC2 instance?"
+    },
+    {
+      "groupId": "DUP-009",
+      "questionIds": [
+        "PDF2-Q185",
+        "PDF2-Q210"
+      ],
+      "sources": [
+        "PDF2 #185",
+        "PDF2 #210"
+      ],
+      "sampleQuestion": "How can AWS Trusted Advisor assist AWS Cloud users? (Select two.)"
+    },
+    {
+      "groupId": "DUP-010",
+      "questionIds": [
+        "PDF2-Q186",
+        "PDF2-Q212"
+      ],
+      "sources": [
+        "PDF2 #186",
+        "PDF2 #212"
+      ],
+      "sampleQuestion": "A user may create a master payer account in order to access aggregated billing data via:"
+    },
+    {
+      "groupId": "DUP-011",
+      "questionIds": [
+        "PDF2-Q187",
+        "PDF2-Q213"
+      ],
+      "sources": [
+        "PDF2 #187",
+        "PDF2 #213"
+      ],
+      "sampleQuestion": "Every few years, a business invests several months in modernizing its on-premises infrastructure. The organization wishes to shorten the tim"
+    },
+    {
+      "groupId": "DUP-012",
+      "questionIds": [
+        "PDF2-Q188",
+        "PDF2-Q214"
+      ],
+      "sources": [
+        "PDF2 #188",
+        "PDF2 #214"
+      ],
+      "sampleQuestion": "Which Amazon Web Services (AWS) offering allows customers to aggregate billing for many accounts?"
+    },
+    {
+      "groupId": "DUP-013",
+      "questionIds": [
+        "PDF2-Q189",
+        "PDF2-Q215"
+      ],
+      "sources": [
+        "PDF2 #189",
+        "PDF2 #215"
+      ],
+      "sampleQuestion": "Which of the following are advantages of Amazon Web Services' cloud computing platform? (Select two.)"
+    },
+    {
+      "groupId": "DUP-014",
+      "questionIds": [
+        "PDF2-Q190",
+        "PDF2-Q216"
+      ],
+      "sources": [
+        "PDF2 #190",
+        "PDF2 #216"
+      ],
+      "sampleQuestion": "An application installed in the AWS Cloud exhibits irregular consumption patterns and is responsible for non-stop workloads. Which Amazon EC"
+    },
+    {
+      "groupId": "DUP-015",
+      "questionIds": [
+        "PDF2-Q191",
+        "PDF2-Q218"
+      ],
+      "sources": [
+        "PDF2 #191",
+        "PDF2 #218"
+      ],
+      "sampleQuestion": "Which of the following is a design concept for AWS Cloud architecture?"
+    },
+    {
+      "groupId": "DUP-016",
+      "questionIds": [
+        "PDF2-Q192",
+        "PDF2-Q219"
+      ],
+      "sources": [
+        "PDF2 #192",
+        "PDF2 #219"
+      ],
+      "sampleQuestion": "The continuous lowering in AWS Cloud price is a result of the following:"
+    },
+    {
+      "groupId": "DUP-017",
+      "questionIds": [
+        "PDF2-Q193",
+        "PDF2-Q223"
+      ],
+      "sources": [
+        "PDF2 #193",
+        "PDF2 #223"
+      ],
+      "sampleQuestion": "Which storage service can be utilized to host static webpages at a minimal cost?"
+    },
+    {
+      "groupId": "DUP-018",
+      "questionIds": [
+        "PDF2-Q194",
+        "PDF2-Q224"
+      ],
+      "sources": [
+        "PDF2 #194",
+        "PDF2 #224"
+      ],
+      "sampleQuestion": "Which AWS services are globally specified rather than regionally defined? (Select two.)"
+    },
+    {
+      "groupId": "DUP-019",
+      "questionIds": [
+        "PDF2-Q195",
+        "PDF2-Q225"
+      ],
+      "sources": [
+        "PDF2 #195",
+        "PDF2 #225"
+      ],
+      "sampleQuestion": "A user must locate, categorize, and safeguard sensitive data stored in Amazon S3 automatically. Which AWS service satisfies these criteria?"
+    },
+    {
+      "groupId": "DUP-020",
+      "questionIds": [
+        "PDF2-Q196",
+        "PDF2-Q227"
+      ],
+      "sources": [
+        "PDF2 #196",
+        "PDF2 #227"
+      ],
+      "sampleQuestion": "Which of the following allows customers to programmatically access the power of AWS services?"
+    },
+    {
+      "groupId": "DUP-021",
+      "questionIds": [
+        "PDF2-Q197",
+        "PDF2-Q233"
+      ],
+      "sources": [
+        "PDF2 #197",
+        "PDF2 #233"
+      ],
+      "sampleQuestion": "Which of the following is a method for enhancing AWS security? (Select two.)"
+    },
+    {
+      "groupId": "DUP-022",
+      "questionIds": [
+        "PDF2-Q198",
+        "PDF2-Q228"
+      ],
+      "sources": [
+        "PDF2 #198",
+        "PDF2 #228"
+      ],
+      "sampleQuestion": "Under the AWS shared responsibility paradigm, the following parties are responsible for the security and patching of the guest operating sys"
+    },
+    {
+      "groupId": "DUP-023",
+      "questionIds": [
+        "PDF2-Q199",
+        "PDF2-Q234"
+      ],
+      "sources": [
+        "PDF2 #199",
+        "PDF2 #234"
+      ],
+      "sampleQuestion": "Which aspects of AWS make it cost viable for workloads with fluctuating customer demand? (Select two.)"
+    },
+    {
+      "groupId": "DUP-024",
+      "questionIds": [
+        "PDF2-Q200",
+        "PDF2-Q230"
+      ],
+      "sources": [
+        "PDF2 #200",
+        "PDF2 #230"
+      ],
+      "sampleQuestion": "A business wants to migrate 40TB of data from on-premises storage systems to Amazon S3. The transfer must occur as rapidly as feasible while"
+    },
+    {
+      "groupId": "DUP-025",
+      "questionIds": [
+        "PDF2-Q480",
+        "PDF2-Q481"
+      ],
+      "sources": [
+        "PDF2 #480",
+        "PDF2 #481"
+      ],
+      "sampleQuestion": "A business intends to store confidential data in an Amazon S3 bucket. Which job falls within the purview of AWS?"
+    }
+  ],
+  "domainDistribution": {
+    "Cloud Concepts": {
+      "count": 209,
+      "percentage": 16.9
+    },
+    "Security and Compliance": {
+      "count": 294,
+      "percentage": 23.7
+    },
+    "Cloud Technology and Services": {
+      "count": 491,
+      "percentage": 39.6
+    },
+    "Billing, Pricing and Support": {
+      "count": 246,
+      "percentage": 19.8
+    }
+  },
+  "needsDomainReviewCount": 90,
+  "needsDomainReviewIds": [
+    "PDF1-Q013",
+    "PDF1-Q027",
+    "PDF1-Q029",
+    "PDF1-Q051",
+    "PDF1-Q053",
+    "PDF1-Q113",
+    "PDF1-Q122",
+    "PDF1-Q133",
+    "PDF1-Q142",
+    "PDF1-Q152",
+    "PDF1-Q166",
+    "PDF1-Q171",
+    "PDF1-Q203",
+    "PDF1-Q208",
+    "PDF1-Q242",
+    "PDF1-Q244",
+    "PDF1-Q252",
+    "PDF1-Q267",
+    "PDF1-Q268",
+    "PDF1-Q270",
+    "PDF1-Q334",
+    "PDF1-Q366",
+    "PDF1-Q378",
+    "PDF1-Q404",
+    "PDF1-Q409",
+    "PDF1-Q422",
+    "PDF1-Q424",
+    "PDF2-Q024",
+    "PDF2-Q058",
+    "PDF2-Q079",
+    "PDF2-Q093",
+    "PDF2-Q101",
+    "PDF2-Q107",
+    "PDF2-Q109",
+    "PDF2-Q112",
+    "PDF2-Q116",
+    "PDF2-Q130",
+    "PDF2-Q139",
+    "PDF2-Q150",
+    "PDF2-Q153",
+    "PDF2-Q159",
+    "PDF2-Q160",
+    "PDF2-Q163",
+    "PDF2-Q171",
+    "PDF2-Q195",
+    "PDF2-Q199",
+    "PDF2-Q225",
+    "PDF2-Q234",
+    "PDF2-Q239",
+    "PDF2-Q269",
+    "PDF2-Q274",
+    "PDF2-Q282",
+    "PDF2-Q297",
+    "PDF2-Q298",
+    "PDF2-Q316",
+    "PDF2-Q318",
+    "PDF2-Q322",
+    "PDF2-Q328",
+    "PDF2-Q377",
+    "PDF2-Q379",
+    "PDF2-Q383",
+    "PDF2-Q387",
+    "PDF2-Q402",
+    "PDF2-Q406",
+    "PDF2-Q415",
+    "PDF2-Q423",
+    "PDF2-Q430",
+    "PDF2-Q437",
+    "PDF2-Q450",
+    "PDF2-Q463",
+    "PDF2-Q464",
+    "PDF2-Q477",
+    "PDF2-Q490",
+    "PDF2-Q501",
+    "PDF2-Q503",
+    "PDF2-Q548",
+    "PDF2-Q562",
+    "PDF2-Q585",
+    "PDF2-Q595",
+    "PDF2-Q610",
+    "PDF2-Q613",
+    "PDF2-Q617",
+    "PDF2-Q643",
+    "PDF2-Q681",
+    "PDF2-Q683",
+    "PDF2-Q686",
+    "PDF2-Q700",
+    "PDF2-Q704",
+    "PDF2-Q760",
+    "PDF2-Q801"
+  ],
+  "extractionFailures": []
+}

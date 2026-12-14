@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment files & credentials (never commit secrets)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*credentials*.json
+
+# Logs and caches
+*.log
+npm-debug.log*
+.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
